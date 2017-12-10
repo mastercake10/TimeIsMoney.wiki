@@ -1,5 +1,5 @@
 ## Default config
-```
+```YML
 configuration-version: 12
 
 debug-log: false
