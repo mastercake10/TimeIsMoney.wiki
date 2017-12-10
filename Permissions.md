@@ -1,4 +1,3 @@
-## Permissions
 | Permission              | Description                                                     | Default  |
 |-------------------------|-----------------------------------------------------------------|----------|
 | tim.*                   | Allows you to use all of the TimeIsMoney commands and features  | op       |

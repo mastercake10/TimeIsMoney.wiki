@@ -1,4 +1,3 @@
-## Commands
 | Command                 | Description                                     | Permission required  |
 |-------------------------|-------------------------------------------------|----------------------|
 | /tim                    | Reloads the TimeIsMoney config.                 | tim.reload           |

@@ -1,5 +1,4 @@
-## Config
-### Default config
+## Default config
 ```
 configuration-version: 12
 
