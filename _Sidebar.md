@@ -4,7 +4,7 @@
 ***
 **Feature Info**  
 [Commands](https://github.com/mastercake10/TimeIsMoney/wiki/Commands)  
-[Signs](https://github.com/mastercake10/TimeIsMoney/wiki/Signs)  
+[Signs](https://github.com/mastercake10/TimeIsMoney/wiki/ATM-Signs)  
 [Permissions](https://github.com/mastercake10/TimeIsMoney/wiki/Permissions)  
 ***
 **Misc.**  
