@@ -1,0 +1,1 @@
+`%tim_atm%` - displays a player's ATM balance
