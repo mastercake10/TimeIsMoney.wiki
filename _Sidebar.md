@@ -5,10 +5,11 @@
 **Feature Info**  
 [Commands](https://github.com/mastercake10/TimeIsMoney/wiki/Commands)  
 [ATM Signs](https://github.com/mastercake10/TimeIsMoney/wiki/ATM-Signs)  
+[Placeholders](https://github.com/mastercake10/TimeIsMoney/wiki/Placeholders)
 [Permissions](https://github.com/mastercake10/TimeIsMoney/wiki/Permissions)  
 ***
 **Misc.**  
-[Config](https://github.com/mastercake10/TimeIsMoney/wiki/Config)  
+[Config](https://github.com/mastercake10/TimeIsMoney/wiki/Config)
 ***
 [![GitHub last commit](https://img.shields.io/github/last-commit/mastercake10/TimeIsMoney.svg)](https://github.com/mastercake10/TimeIsMoney/commits/master)
 [![discord](https://discordapp.com/api/guilds/330725294749122561/widget.png)](https://discord.gg/3xgsPh8)
